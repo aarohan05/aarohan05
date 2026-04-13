@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Aarohan 👋
 
-<!--
-**aarohan05/aarohan05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI/ML student at KIIT  
+💡 Passionate about Machine Learning and AI  
+🚀 Building real-world ML projects  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python, Java (basic)  
+- NumPy, Pandas, Scikit-learn  
+- Git, GitHub, VS Code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- 🏠 House Price Prediction  
+- 📧 Spam Email Classifier  
+- 🤖 AI Chatbot  
+
+## 📊 Currently Learning
+- Machine Learning  
+- Data Analysis  
+- Deep Learning  
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/aarohan-sahay-734768346  
+- Email: sahayaarohan0501@gmail.com
